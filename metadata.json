@@ -1,0 +1,6 @@
+{
+  "name": "Drawing-to-3D Animator",
+  "description": "Studio web interaktif untuk mengubah gambar 2D (PNG, JPG, SVG, DXF) menjadi model 3D beranimasi dengan kontrol timeline, kamera keyframe, pipeline modular, serta ekspor video WebM/MP4 dan aset GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
